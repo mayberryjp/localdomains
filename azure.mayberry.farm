@@ -12,8 +12,8 @@
 10.0.20.54,mite.azure.mayberry.farm,86400
 10.0.20.55,miteweb.azure.mayberry.farm,86400
 10.0.20.30,mosquitto.azure.mayberry.farm,86400
-10.0.20.50,n8n.azure.mayberry.farm,86400
 10.0.20.51,n8n-runners.azure.mayberry.farm,86400
+10.0.20.50,n8n.azure.mayberry.farm,86400
 10.0.20.15,ntp.azure.mayberry.farm,86400
 10.0.20.56,openclaw-gateway.azure.mayberry.farm,86400
 192.168.4.4,portainer.azure.mayberry.farm,86400
