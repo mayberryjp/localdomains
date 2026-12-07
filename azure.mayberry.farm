@@ -5,6 +5,7 @@
 10.0.20.27,drop-viewer-backend.azure.mayberry.farm,86400
 10.0.20.28,drop-viewer-frontend.azure.mayberry.farm,86400
 10.0.20.46,earthquake-mqtt-receiver.azure.mayberry.farm,86400
+10.0.20.29,ha-kuma-proxy.azure.mayberry.farm,86400
 10.0.20.35,homeassistant.azure.mayberry.farm,86400
 10.0.20.52,homelabids-masterapi.azure.mayberry.farm,86400
 10.0.20.23,homepage.azure.mayberry.farm,86400

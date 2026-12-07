@@ -1,6 +1,7 @@
 10.3.20.11,docker-updater.farm.mayberry.farm,86400
 10.3.20.36,esphome.farm.mayberry.farm,86400
 10.3.20.32,frigate.farm.mayberry.farm,86400
+10.3.20.29,ha-kuma-proxy.farm.mayberry.farm,86400
 10.3.20.43,hermes.farm.mayberry.farm,86400
 10.3.20.35,homeassistant.farm.mayberry.farm,86400
 10.3.20.16,localmonitoring.farm.mayberry.farm,86400
