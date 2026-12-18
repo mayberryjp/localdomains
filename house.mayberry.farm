@@ -19,8 +19,8 @@
 10.1.40.40,sando.house.mayberry.farm,86400
 10.1.20.14,syslog-ng.house.mayberry.farm,86400
 10.1.20.13,tcpmeshdaemon.house.mayberry.farm,86400
-10.1.20.21,unifi-network-application.house.mayberry.farm,86400
 10.1.20.63,unifi-db.house.mayberry.farm,86400
+10.1.20.21,unifi-network-application.house.mayberry.farm,86400
 10.1.20.18,uptimekuma-v2-api.house.mayberry.farm,86400
 10.1.20.17,uptimekuma.house.mayberry.farm,86400
 10.1.20.31,zwavejs2mqtt.house.mayberry.farm,86400

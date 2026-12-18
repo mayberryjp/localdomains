@@ -19,8 +19,8 @@
 10.2.40.40,sando.office.mayberry.farm,86400
 10.2.20.14,syslog-ng.office.mayberry.farm,86400
 10.2.20.13,tcpmeshdaemon.office.mayberry.farm,86400
-10.2.20.21,unifi-network-application.office.mayberry.farm,86400
 10.2.20.63,unifi-db.office.mayberry.farm,86400
+10.2.20.21,unifi-network-application.office.mayberry.farm,86400
 10.2.20.18,uptimekuma-v2-api.office.mayberry.farm,86400
 10.2.20.17,uptimekuma.office.mayberry.farm,86400
 10.2.20.31,zwavejs2mqtt.office.mayberry.farm,86400
