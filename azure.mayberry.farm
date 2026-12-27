@@ -31,3 +31,4 @@ docker.azure.mayberry.farm,portainer.azure.mayberry.farm,86400
 10.0.20.17,uptimekuma.azure.mayberry.farm,86400
 10.0.20.25,vnstat_backend.azure.mayberry.farm,86400
 10.0.20.26,vnstat_frontend.azure.mayberry.farm,86400
+10.0.20.58,yurefyi-api.azure.mayberry.farm,86400
