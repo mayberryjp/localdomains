@@ -16,6 +16,7 @@
 10.4.20.15,ntp.codex.mayberry.farm,86400
 10.4.20.44,ollama.codex.mayberry.farm,86400
 10.4.20.45,open-webui.codex.mayberry.farm,86400
+10.4.20.89,openrouter-monitor.codex.mayberry.farm,86400
 10.4.20.64,paperless-broker.codex.mayberry.farm,86400
 10.4.20.65,paperless-db.codex.mayberry.farm,86400
 10.4.20.88,paperless-gotenberg.codex.mayberry.farm,86400
