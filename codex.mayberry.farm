@@ -18,6 +18,8 @@
 10.4.20.45,open-webui.codex.mayberry.farm,86400
 10.4.20.64,paperless-broker.codex.mayberry.farm,86400
 10.4.20.65,paperless-db.codex.mayberry.farm,86400
+10.4.20.88,paperless-gotenberg.codex.mayberry.farm,86400
+10.4.20.87,paperless-tika.codex.mayberry.farm,86400
 10.4.20.86,paperless-translator.codex.mayberry.farm,86400
 10.4.20.80,paperless.codex.mayberry.farm,86400
 10.4.20.20,pfsense_backup.codex.mayberry.farm,86400
