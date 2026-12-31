@@ -19,6 +19,7 @@
 10.4.20.45,open-webui.codex.mayberry.farm,86400
 10.4.20.64,paperless-broker.codex.mayberry.farm,86400
 10.4.20.65,paperless-db.codex.mayberry.farm,86400
+10.4.20.86,paperless-translator.codex.mayberry.farm,86400
 10.4.20.80,paperless.codex.mayberry.farm,86400
 10.4.20.85,pdf-translate-webhook.codex.mayberry.farm,86400
 10.4.20.84,pdf-translate.codex.mayberry.farm,86400
